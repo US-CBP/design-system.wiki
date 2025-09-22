@@ -10,8 +10,7 @@ _The `react-components` package uses the compiled `css` file for its own styling
 
 After building the files, you can run:
 
-1. Run `npm run vanilla-sb` to start the Storybook instance for the `vanilla` workspace.
-2. Run `npm run react-sb` to start the Storybook instance for the `react-components` workspace.
+Run `npm run stencil-sb` to start the Storybook instance for the `web-components` workspace.
 
 ## Commands
 
@@ -19,11 +18,10 @@ After building the files, you can run:
 $ cd design-system
 $ npm install
 
-$ npm run vanilla-build    # runs vite build to build out css and js in vanilla package
-$ npm run vanilla-sb       # runs storybook for the vanilla package
-
-$ npm run react-sb       # runs storybook for the react-components package
-$ npm run react-build    # runs vite build to build out css and js in react-components package
+$ npm run build-tokens     # builds CSS and SCSS files from the JSON design tokens
+$ npm run stencil-sb       # builds the web components and runs storybook for the web components package
+$ npm run react-build      # builds the react-components package
+$ npm run build-all        # builds web components and React components packages
 ```
 
 ## Workspaces
